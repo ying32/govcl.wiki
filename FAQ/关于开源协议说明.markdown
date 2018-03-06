@@ -1,2 +1,0 @@
-LGPL-2.1跟GPL有区别的，并不影响您进行商业应用开发， 主要是针对govcl库的限制。详情请参考 [LGPL-2.1](https://gitee.com/oschina/git-osc/wikis/License) 说明。
- 

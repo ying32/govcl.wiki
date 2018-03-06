@@ -1,6 +1,0 @@
-`NewXXX`  新建一个对象，比如：NewForm，新建一个TForm对象  
-`XXXFromInst` 新建一个XXX对象来自实例  
-`XXXFromObj` 新建一个XXX对象来自一个对象   
-`Free` 释放对象   
-`Instance` 对象实例指针  
-`IsValid` 对象实例指针是否有效   
