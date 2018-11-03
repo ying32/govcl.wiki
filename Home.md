@@ -1,4 +1,3 @@
-Welcome to the govcl wiki!
 
 * [更新日志(What's new)](../wiki/更新日志)   
 
