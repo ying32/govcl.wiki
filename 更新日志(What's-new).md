@@ -28,6 +28,8 @@
 * 22、添加一个新的drawgrid例子，见samples/grids/drawgrid。 
 * 23、在非Windows下“LazyProc”的Find方法增加互斥锁。
 * 24、所有libvcl源代码文件编码变更为UTF-8。 
+* 25、TApplication.CreateForm参数变化，详细参考注释。
+* 26、正式移除标记为丢弃的方法: TApplication.CreateFormFromFile、TApplication.CreateFormFromStream、TApplication.CreateFormFromBytes。
 
 ---
  -- res2go --  
