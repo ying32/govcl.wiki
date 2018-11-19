@@ -25,7 +25,7 @@
 * 19、添加新方法：TCanvas.TextRect3。
 * 20、TStringGrid、TDrawGrid、TValueListEditor添加OnDrawCell事件。
 * 21、添加新枚举类型TGridOptionLz，用于liblcl库Grid控件Options属性。因为无法兼容Delphi。
-* 22、添加一个新的drawgrid例子，见samples/grid/drawgrid。 
+* 22、添加一个新的drawgrid例子，见samples/grids/drawgrid。 
 * 23、在非Windows下“LazyProc”的Find方法增加互斥锁。
 * 24、所有libvcl源代码文件编码变更为UTF-8。 
 
