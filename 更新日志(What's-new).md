@@ -1,3 +1,51 @@
+## v1.2.1  
+
+2018-11-20  
+
+ -- govcl --  
+
+* 1、govcl增加的“arm”编译约束。
+* 2、liblcl类补丁，兼容Delphi。
+* 3、添加linux下获取当前系统语言。
+* 4、win包添加新的winapi: SetForegroundWindow
+* 5、libvcl库添加新的png解码器“TPortableNetworkGraphic”，用来兼容liblcl。
+* 6、使用新的“hash”函数传递事件回调ID，解决上下文信息丢失问题。
+* 7、修改liblcl窗口默认宽度=678和高度=321。
+* 8、api包中不再直接公开eventCallbackMap、messageCallbackMap两个变量，并使用EventCallbackOf、MessageCallbackOf替代。
+* 9、api包DSynchronize函数，当执行完后删除事件ID。
+* 10、重构“事件关联”功能。
+* 11、“事件关联”增加tag字段用于res2go共享事件，支持多个事件共享。
+* 12、rtl包添加一个"IsNil"函数，用于判断interface{}为空。
+* 13、libvcl与liblcl移除TGoEvent类型，改用方法地址替代TGoEvent 。
+* 14、libvcl修改AllowDropFiles属性read方法不再使用变量。并修复样式改变的情况下失效问题。
+* 15、liblcl使用宏简化事件代码。
+* 16、添加一个新的TMiniWebview组件，支持liblcl/libvcl 32bit/64bit,  macOS32/cocoa接口。
+* 17、调整exts/tools包中mactool，如果存在则复制$GOPATH/bin/liblcl.dylib至当前可执行文件目录。
+* 18、修复TCanvas.TextRect2。
+* 19、添加新方法：TCanvas.TextRect3。
+* 20、TStringGrid、TDrawGrid、TValueListEditor添加OnDrawCell事件。
+* 21、添加新枚举类型TGridOptionLz，用于liblcl库Grid控件Options属性。因为无法兼容Delphi。
+* 22、添加一个新的drawgrid例子，见samples/grid/drawgrid。 
+* 23、在非Windows下“LazyProc”的Find方法增加互斥锁。
+* 24、所有libvcl源代码文件编码变更为UTF-8。 
+
+---
+ -- res2go --  
+
+* 1、添加linux和macOS编译配置。  
+* 2、修改：检查到不支持的组件后直接停止当前文件转换。  
+* 3、添加检测环境变量“LANG”判断是否为中文系统。  
+* 4、修复“-outbytes”选项保存时太慢的问题。  
+* 4、修复没有“-outbytes”选项时不保存gfm文件问题。  
+* 5、添加新选项“-usestr，默认为true”。  
+* 6、增加支持共享事件导出（支持多个事件，见res2goTest例程）。  
+* 7、添加新选项-origfn，生成的.go文件使用原始的delphi/lazarus单元名，默认为false。  
+* 8、移除“-gui”选项。
+* 9、修改：“-encrypt”默认为false。
+* 10、更新res2go二进制，并添加res2go macOS二进制。
+
+---
+
 ## v1.2.0  
 
 2018-11-05  
