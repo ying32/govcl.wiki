@@ -21,7 +21,7 @@
 * 15、liblcl使用宏简化事件代码。
 * 16、添加一个新的TMiniWebview组件，支持liblcl/libvcl 32bit/64bit,  macOS32/cocoa接口。
 * 17、调整exts/tools包中mactool，如果存在则复制$GOPATH/bin/liblcl.dylib至当前可执行文件目录。
-* 18、修复TCanvas.TextRect2。
+* 18、liblcl:修复TCanvas.TextRect2。
 * 19、添加新方法：TCanvas.TextRect3。
 * 20、liblcl: TStringGrid、TDrawGrid、TValueListEditor添加OnDrawCell事件。
 * 21、添加新枚举类型TGridOptionLz，用于liblcl库Grid控件Options属性。因为无法兼容Delphi。
