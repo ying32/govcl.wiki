@@ -23,7 +23,7 @@
 * 17、调整exts/tools包中mactool，如果存在则复制$GOPATH/bin/liblcl.dylib至当前可执行文件目录。
 * 18、修复TCanvas.TextRect2。
 * 19、添加新方法：TCanvas.TextRect3。
-* 20、TStringGrid、TDrawGrid、TValueListEditor添加OnDrawCell事件。
+* 20、liblcl: TStringGrid、TDrawGrid、TValueListEditor添加OnDrawCell事件。
 * 21、添加新枚举类型TGridOptionLz，用于liblcl库Grid控件Options属性。因为无法兼容Delphi。
 * 22、添加一个新的drawgrid例子，见samples/grids/drawgrid。 
 * 23、在非Windows下“LazyProc”的Find方法增加互斥锁。
