@@ -2,8 +2,9 @@
 
  -- govcl --
 
-* 1、libvcl: TThumbBarButton增加ButtonState属性。
-* 2、更加完善的mp3Player例子。 
+* 1、 自动绑定事件增加：当设置了“之后绑定子组件事件”标识后自动设置组件的名称。 
+* 2、libvcl: TThumbBarButton增加ButtonState属性。
+* 3、更加完善的mp3Player例子。 
 
 ## v1.2.1  
 
