@@ -1,3 +1,10 @@
+## 下个版本
+
+ -- govcl --
+
+* 1、libvcl: TThumbBarButton增加ButtonState属性。
+* 2、更加完善的mp3Player例子。 
+
 ## v1.2.1  
 
 2018-11-20  
