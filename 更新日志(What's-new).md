@@ -5,7 +5,11 @@
 * 1、自动绑定事件增加：当设置了“之后绑定子组件事件”标识后自动设置组件的名称。 
 * 2、libvcl: TThumbBarButton增加ButtonState属性。
 * 3、更加完善的mp3Player例子。 
-* 4、增加vcl.SelectDirectory3函数，用于简化vcl.SelectDirectory2函数。
+* 4、增加vcl.SelectDirectory3函数，用于简化vcl.SelectDirectory2函数。 
+
+ -- res2go --
+
+* 1、res2go添加“-pause”选项。主要用于集成在IDE内的。 
 
 ## v1.2.1  
 
