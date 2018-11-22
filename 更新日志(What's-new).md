@@ -2,7 +2,7 @@
 
  -- govcl --
 
-* 1、自动绑定事件增加：当设置了“之后绑定子组件事件”标识后自动设置组件的名称。 
+* 1、自动绑定事件增加：当“afterBindSubComponentsEvents=true”时自动设置组件的名称。 
 * 2、libvcl: TThumbBarButton增加ButtonState属性。
 * 3、更加完善的mp3Player例子。 
 * 4、增加vcl.SelectDirectory3函数，用于简化vcl.SelectDirectory2函数。 
@@ -39,49 +39,4 @@
 * 20、liblcl: TStringGrid、TDrawGrid、TValueListEditor添加OnDrawCell事件。
 * 21、添加新枚举类型TGridOptionLz，用于liblcl库Grid控件Options属性。因为无法兼容Delphi。
 * 22、添加一个新的drawgrid例子，见samples/grids/drawgrid。 
-* 23、在非Windows下“LazyProc”的Find方法增加互斥锁。
-* 24、所有libvcl源代码文件编码变更为UTF-8。 
-* 25、TApplication.CreateForm参数变化，详细参考注释。
-* 26、正式移除标记为丢弃的方法: TApplication.CreateFormFromFile、TApplication.CreateFormFromStream、TApplication.CreateFormFromBytes。
-
----
- -- res2go --  
-
-* 1、添加linux和macOS编译配置。  
-* 2、修改：检查到不支持的组件后直接停止当前文件转换。  
-* 3、添加检测环境变量“LANG”判断是否为中文系统。  
-* 4、修复“-outbytes”选项保存时太慢的问题。  
-* 4、修复没有“-outbytes”选项时不保存gfm文件问题。  
-* 5、添加新选项“-usestr，默认为true”。  
-* 6、增加支持共享事件导出（支持多个事件，见res2goTest例程）。  
-* 7、添加新选项-origfn，生成的.go文件使用原始的delphi/lazarus单元名，默认为false。  
-* 8、移除“-gui”选项。
-* 9、修改：“-encrypt”默认为false。
-* 10、更新res2go二进制，并添加res2go macOS二进制。
-
----
-
-## v1.2.0  
-
-2018-11-05  
-
-  * 1、修复liblcl在linux和macOS下在协程中使用vcl.ShowMessage或其它模态窗口时应用程序崩溃问题。bug提交来源于issues #14。  
-
-2018-11-03  
-
-  * 1、限制govcl最要低要求go1.9.0；
-  * 2、res2go增加新的选项“-outbytes”。 
-  * 3、res2go添加新特性, 私有字段，详见“res2goTest”例子。
-  * 4、修复了xunleidownloader例子中的bug。
-  * 5、多国语言包修改："RegisterLibResouces"的调用移至包内init函数，以后不再需要手动注册了并移除“RegisterLibResouces”函数。
-  * 6、“api.DSynchronize”增加互斥锁。防止多个go协程更新造成崩溃问题。
-  * 7、res2go说明中增加集成到Delphi/Lazarus IDE的方法。
-  * 8、res2go “输入”、“输出”默认目录使用相对路径。
-  * 9、添加新组件：TSpinEdit。并更新stdcontrols例程用于演示新组件。
-  * 10、“win”包增加资源相关的api和类型。
-  * 11、res2go添加支持“TSpinEdit”组件导出。
-  * 12、增加窗口的消息捕获事件“OnWndProc”。用法例子见“messageTest”。 
-  * 13、添加一个新的“message”包，里面包含windows消息常量（linux、MacOS也可用）和VCL消息常量。用法例子见“messageTest”。 
-  * 14、“win”包增加新api"GetModuleFileNameExW"。 
-  * 15、更新windowsProcess和multilanguage例程。
-  * 16、更新go编译约束。
+* 23、在非Windows下“LazyProc”
