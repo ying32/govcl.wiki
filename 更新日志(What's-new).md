@@ -6,7 +6,8 @@
 * 2、libvcl: TThumbBarButton增加ButtonState属性。
 * 3、更加完善的mp3Player例子。 
 * 4、增加vcl.SelectDirectory3函数，用于简化vcl.SelectDirectory2函数。 
-* 5、添加“rtl.LibStringEncoding”和“rtl.LibVersion”两个函数，用于获取当前库信息。
+* 5、添加“rtl.LibStringEncoding”和“rtl.LibVersion”两个函数，用于获取当前库信息。 
+* 6、修复“multilang”包，当前可执行文件目录不存在“Langs”目录时程序崩溃的错误。  
 
  -- res2go --
 
