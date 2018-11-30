@@ -8,7 +8,11 @@
 * 4、增加vcl.SelectDirectory3函数，用于简化vcl.SelectDirectory2函数。 
 * 5、添加“rtl.LibStringEncoding”和“rtl.LibVersion”两个函数，用于获取当前库信息。 
 * 6、修复“multilang”包，当前可执行文件目录不存在“Langs”目录时程序崩溃的错误。  
-* 7、多国语言支持TStrings类型本地化，例如：TComboBox.Items、TListBox.Items。 
+* 7、多国语言支持TStrings类型本地化，例如：TComboBox.Items、TListBox.Items。  
+* 8、添加新的jsonToGo、jsonViewer例子。
+  * jsonToGo是用于将一段json数据转为Go的结构，以方便json.Unmarshal填充。
+  * jsonViewer是用于将一段json数据以树的形式显示
+* 9、添加一些剪切板格式常量。
 
  -- res2go --
 
