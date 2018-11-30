@@ -8,7 +8,7 @@
 * 4、增加vcl.SelectDirectory3函数，用于简化vcl.SelectDirectory2函数。 
 * 5、添加“rtl.LibStringEncoding”和“rtl.LibVersion”两个函数，用于获取当前库信息。 
 * 6、修复“multilang”包，当前可执行文件目录不存在“Langs”目录时程序崩溃的错误。  
-* 7、多国语言支持TStrings类型本地化。 
+* 7、多国语言支持TStrings类型本地化，比如：TComboBox.Items、TListBox.Items。 
 
  -- res2go --
 
