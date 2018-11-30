@@ -85,4 +85,7 @@
   * 13、添加一个新的“message”包，里面包含windows消息常量（linux、MacOS也可用）和VCL消息常量。用法例子见“messageTest”。 	
   * 14、“win”包增加新api"GetModuleFileNameExW"。 	
   * 15、更新windowsProcess和multilanguage例程。	
-  * 16、更新go编译约束。
+  * 16、更新go编译约束。 
+
+ ---	
+## 更早的日志请查看提交记录  
