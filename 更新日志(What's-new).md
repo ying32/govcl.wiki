@@ -4,6 +4,10 @@
 
 * 1、liblcl添加TApplication.RestoreTopMosts方法，用来兼容libvcl。
 
+ -- res2go --
+
+* 1、res2go添加“-pkgname”选项。用于生成的Form相关的go文件包名，不包括main.go文件。
+
 ## v1.2.2 
 
  -- govcl --
