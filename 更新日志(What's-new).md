@@ -1,3 +1,9 @@
+## 下个版本，dev分支(Next version, dev branch)
+
+ -- govcl --
+
+* 1、liblcl添加TApplication.RestoreTopMosts方法，用来兼容libvcl。
+
 ## v1.2.2 
 
  -- govcl --
