@@ -5,3 +5,4 @@
 
 * 1、Linux Mint下最小化托盘后(隐藏了主窗口)，主窗口不能显示出来
 * 2、Windows下TreeView丢失Thumb。
+* 3、TabSheet背景问题。
