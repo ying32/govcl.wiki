@@ -3,6 +3,7 @@
  -- govcl --
 
 * 1、liblcl添加TApplication.RestoreTopMosts方法，用来兼容libvcl。
+* 2、自动绑定事件中，如果组件不支持某个事件则打印提示。
 
  -- res2go --
 
