@@ -9,6 +9,8 @@
 
 * 1、res2go添加“-pkgname”选项。用于生成的Form相关的go文件包名，不包括main.go文件。
 
+**等待Lazarus2.0正式版本发布后再更新。**
+
 ## v1.2.2 
 
  -- govcl --
