@@ -4,12 +4,13 @@
 
 * 1、liblcl添加TApplication.RestoreTopMosts方法，用来兼容libvcl。
 * 2、自动绑定事件中，如果组件不支持某个事件则打印提示。
+* 3、"liblcl"源码更新至Lazarus 2.0版本LCL库。
 
  -- res2go --
 
 * 1、res2go添加“-pkgname”选项。用于生成的Form相关的go文件包名，不包括main.go文件。
 
-**等待Lazarus2.0正式版本发布后再更新。**
+
 
 ## v1.2.2 
 
