@@ -5,6 +5,10 @@
 * 1、liblcl添加TApplication.RestoreTopMosts方法，用来兼容libvcl。
 * 2、自动绑定事件中，如果组件不支持某个事件则打印提示。
 * 3、"liblcl"源码更新至Lazarus 2.0版本LCL库，[Lazarus_2.0.0_release_notes](http://wiki.lazarus.freepascal.org/Lazarus_2.0.0_release_notes)、[Lazarus_2.0_fixes_branch](http://wiki.freepascal.org/Lazarus_2.0_fixes_branch)。
+* 4、添加一些TTreeView常量和结构。
+* 5、TListView的TListItem添加ListView属性。
+* 6、TTreeView的TNodeItem添加TreeView属性。
+* 7、添加一个treeview_checkbox例程，只适合用Windows。
 
  -- res2go --
 
