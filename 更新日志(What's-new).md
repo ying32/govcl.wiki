@@ -9,6 +9,7 @@
 * 5、TListView的TListItem添加ListView属性。
 * 6、TTreeView的TNodeItem添加TreeView属性。
 * 7、添加一个treeview_checkbox例程，只适合用Windows。
+* 8、添加一个pagecontrolwizard演示例程。
 
  -- res2go --
 
