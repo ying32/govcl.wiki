@@ -10,6 +10,7 @@
 * 6、TTreeView的TNodeItem添加TreeView属性。
 * 7、添加一个treeview_checkbox例程，只适合用Windows。
 * 8、添加一个pagecontrolwizard演示例程。
+* 9、调整Windows下dll搜索，当exe目录下有符合条件的liblcl.dll则优先加载。
 
  -- res2go --
 
