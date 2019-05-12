@@ -11,7 +11,7 @@
 * 7、添加一个treeview_checkbox例程，只适合用Windows。
 * 8、添加一个pagecontrolwizard演示例程。
 * 9、调整Windows下dll搜索，当exe目录下有符合条件的liblcl.dll则优先加载。
-* 10、liblcl源代码已经采用Lazarus2.0.2编译
+* 10、liblcl源代码已经采用[Lazarus2.0.2](https://forum.lazarus.freepascal.org/index.php/topic,45062.0.html?PHPSESSID=mgrsgl8c6kvr6hbr4v5rc1hrf0)编译
 * 11、macOS下的liblcl现在提供cocoa 64位的dylib
 
  -- res2go --
