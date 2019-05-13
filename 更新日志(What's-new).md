@@ -2,6 +2,13 @@
 
  -- govcl --
 
+
+ -- res2go --
+
+## v1.2.3 
+
+ -- govcl --
+
 * 1、liblcl添加TApplication.RestoreTopMosts方法，用来兼容libvcl。
 * 2、自动绑定事件中，如果组件不支持某个事件则打印提示。
 * 3、"liblcl"源码更新至Lazarus 2.0版本LCL库，[Lazarus_2.0.0_release_notes](http://wiki.lazarus.freepascal.org/Lazarus_2.0.0_release_notes)、[Lazarus_2.0_fixes_branch](http://wiki.freepascal.org/Lazarus_2.0_fixes_branch)。
@@ -9,7 +16,7 @@
 * 5、TListView的TListItem添加ListView属性。
 * 6、TTreeView的TNodeItem添加TreeView属性。
 * 7、添加一个treeview_checkbox例程，只适合用Windows。
-* 8、添加一个pagecontrolwizard演示例程。
+* 8、添加一个pagecontrolwizard演示例程(macOS和linux有bug)。
 * 9、调整Windows下dll搜索，当exe目录下有符合条件的liblcl.dll则优先加载。
 * 10、liblcl源代码已经采用[Lazarus2.0.2](https://forum.lazarus.freepascal.org/index.php/topic,45062.0.html?PHPSESSID=mgrsgl8c6kvr6hbr4v5rc1hrf0)编译
 * 11、macOS下的liblcl现在提供cocoa 64位的dylib
