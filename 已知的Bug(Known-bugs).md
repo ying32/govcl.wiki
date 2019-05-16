@@ -5,7 +5,7 @@
 
 * 1、Linux Mint 17下最小化托盘后(隐藏了主窗口)，主窗口不能显示出来
 * 2、Windows下TreeView、TSpeedButton等丢失Thumb（dev分支已经解决此问题）。
-* 3、TabSheet背景问题（解决办法：dev分支已经解决此问题）。
+* 3、TabSheet背景问题（dev分支已经解决此问题）。
 * 4、MacOS及Linux下TPageControl隐藏TabVisible后不能显示。
 * 5、MacOS及Linux不能正确设置资源窗口中Form的Position（解决办法：通过手动调用Form.ScreenCenter()方法来设置）。
 * 7、MacOS下TCheckListBox禁用不生效。
