@@ -3,6 +3,7 @@
  -- govcl --
 
 * 1、修复: Windows下liblcl某些控件不能正确应用Windows Theme问题。
+* 2、`win`包添加Windows API: `EnumWindows`、`EnumChildWindows`。
 
  -- res2go --
 
