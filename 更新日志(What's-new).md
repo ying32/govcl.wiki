@@ -4,7 +4,7 @@
 
 * 1、修复: Windows下liblcl某些控件不能正确应用Windows Theme问题。
 * 2、`win`包添加Windows API: `EnumWindows`、`EnumChildWindows`。 
-* 3、添加一个simplelibvlc测试例程（主要测试可行性）。 
+* 3、添加一个simplelibvlc测试例程（已在Windows和MacOS下测试通过）（主要测试可行性）。 
 * 4、由于sourceforge.net已经可以访问，liblcl macOS下的二进制已经由2.0.2编译。
 
  -- res2go --
