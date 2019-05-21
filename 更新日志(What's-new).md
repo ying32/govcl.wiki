@@ -8,6 +8,8 @@
 * 4、由于sourceforge.net已经可以访问，liblcl macOS下的二进制已经由2.0.2编译。
 * 5、添加一个新包`floatpatch`：用于解决syscall不能返回浮点结果的问题（不支持arm）。 
 * 6、Windows下的libvcl和liblcl移除`TMiniWebBrowser`的边框和鼠标右键支持。
+* 7、尝试添加`GetGDKWindowXID`解决linux下获取控件的X11 ID。
+
 
  -- res2go --
 
