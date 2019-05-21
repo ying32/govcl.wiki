@@ -10,3 +10,4 @@
 * 5、MacOS及Linux不能正确设置资源窗口中Form的Position（解决办法：通过手动调用Form.ScreenCenter()方法来设置）。
 * 7、MacOS下TCheckListBox禁用不生效。
 * 8、MacOS下carbon组件库TRadioButton不能访问或者设置ItemIndex、Items属性，解决办法参考（samples/rproxy例程）。
+* 9、liblcl下的TCustomGrid控件SetRowCount初始时要不就不调用，要不就设置为1行，这个问题是从2.0版本开始的，看了源代码里面将0改为1了。
