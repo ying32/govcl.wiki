@@ -4,7 +4,7 @@
 
 * 1、修复: Windows下liblcl某些控件不能正确应用Windows Theme问题。
 * 2、`win`包添加Windows API: `EnumWindows`、`EnumChildWindows`。 
-* 3、添加一个simplelibvlc测试例程（已在Windows和MacOS下测试通过）（主要测试可行性）。 
+* 3、添加一个simplelibvlc测试例程（已在Windows、MacOS、Linux Mint下测试通过，linux表现不佳）（主要测试可行性）。 
 * 4、由于sourceforge.net已经可以访问，liblcl macOS下的二进制已经由2.0.2编译。
 * 5、添加一个新包`floatpatch`：用于解决syscall不能返回浮点结果的问题（不支持arm）。 
 * 6、Windows下的libvcl和liblcl移除`TMiniWebBrowser`的边框和鼠标右键支持。
