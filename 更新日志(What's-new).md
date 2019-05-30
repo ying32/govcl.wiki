@@ -3,14 +3,12 @@
  -- govcl --
 
 * 修复: Windows下liblcl某些控件不能正确应用Windows Theme问题。
-* `win`包添加Windows API: `EnumWindows`、`EnumChildWindows`。 
+* `win`包添加Windows API: `EnumWindows`、`EnumChildWindows`、`SetBkMode`以及一些Windows下ListView常量。。 
 * 添加一个simplelibvlc测试例程（已在Windows、MacOS、Linux Mint下测试通过，linux表现不佳）（主要测试可行性）。 
 * 由于sourceforge.net已经可以访问，liblcl macOS下的二进制已经由2.0.2编译。
 * 添加一个新包`floatpatch`：用于解决syscall不能返回浮点结果的问题（不支持arm）。 
 * Windows下的libvcl和liblcl移除`TMiniWebBrowser`的边框和鼠标右键支持。
 * 添加`GetGDKWindowXID`解决linux下获取控件的X11 ID。
-* 添加Winapi: SetBkMode。
-* 添加一些windows ListView常量。
 * 添加一个新例子：listviewadvcustomdraw。
 
 
