@@ -10,7 +10,7 @@
 * Windows下的libvcl和liblcl移除`TMiniWebBrowser`的边框和鼠标右键支持。
 * 添加`GetGDKWindowXID`解决linux下获取控件的X11 ID。
 * 添加一个新例子：listviewadvcustomdraw。
-
+* 添加TForm的ShowInTaskBar属性。  
 
  -- res2go --
 
