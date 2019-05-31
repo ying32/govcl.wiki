@@ -11,6 +11,7 @@
 * 添加`GetGDKWindowXID`解决linux下获取控件的X11 ID。
 * 添加一个新例子：listviewadvcustomdraw。
 * 添加TForm的ShowInTaskBar属性。  
+* Windows下的TMiniWebbrowser添加ExecuteScript、ExecuteJS方法及OnJSExternal事件，用法参考samples\miniwebview例子。 
 
  -- res2go --
 
