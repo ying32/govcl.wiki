@@ -14,11 +14,13 @@
 * Windows下的TMiniWebbrowser添加ExecuteScript、ExecuteJS方法及OnJSExternal事件，用法参考samples\miniwebview例子。 
 * 添加一个新的组件：TTaskDialog以及TTaskDialog对应例子samples\taskdialog。
 
+
  -- res2go --
 
 * 修复：res2go内存访问错误。
 * 调整：提前`-outres`参数语句
 * 调整：加载dfm、lfm、lpr、dpr文件时读取时的模式。
+* 增加：支持导出TTaskDialog。
 
 ## v1.2.3 
 
