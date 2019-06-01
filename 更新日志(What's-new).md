@@ -19,7 +19,7 @@
 
 * 修复：res2go内存访问错误。
 * 调整：提前`-outres`参数语句
-* 调整：加载dfm、lfm、lpr、dpr文件时读取时的模式。
+* 调整：加载dfm、lfm、lpr、dpr文件访问模式。
 * 增加：支持导出TTaskDialog。
 
 ## v1.2.3 
