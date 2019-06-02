@@ -13,6 +13,7 @@
 * 添加TForm的ShowInTaskBar属性(用来兼容Lazarus)。  
 * Windows下的TMiniWebView添加ExecuteScript、ExecuteJS、LoadHTML方法及OnJSExternal事件，用法参考samples\miniwebview例子。 
 * 添加一个新的组件：TTaskDialog以及TTaskDialog对应例子samples\taskdialog。
+* 进一步完善macOS下TMiniWebview组件并移除carbon支持。
 
 
  -- res2go --
