@@ -14,6 +14,7 @@
 * 新增：Windows下的TMiniWebView添加ExecuteScript、ExecuteJS、LoadHTML方法及OnJSExternal事件，用法参考samples\miniwebview例子。 
 * 新增：添加一个新的组件：TTaskDialog以及TTaskDialog对应例子samples\taskdialog。
 * 修改：进一步完善macOS下TMiniWebview组件并移除carbon支持。
+* 重要：不再提供mac OS 32位的liblcl.dylib了。
 
 
  -- res2go --
