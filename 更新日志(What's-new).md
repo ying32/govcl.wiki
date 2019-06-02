@@ -2,7 +2,7 @@
 
  -- govcl --
 
-* 修复: Windows下liblcl某些控件不能正确应用Windows Theme问题。
+* 修复： Windows下liblcl某些控件不能正确应用Windows Theme问题。
 * 新增：`win`包添加Windows API: `EnumWindows`、`EnumChildWindows`、`SetBkMode`以及一些Windows下ListView常量。。 
 * 新增：添加一个simplelibvlc测试例程（已在Windows、MacOS、Linux Mint下测试通过，linux表现不佳）（主要测试可行性）。 
 * 调整：由于sourceforge.net已经可以访问，liblcl macOS下的二进制已经由2.0.2编译。
