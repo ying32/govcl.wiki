@@ -3,17 +3,17 @@
  -- govcl --
 
 * 修复: Windows下liblcl某些控件不能正确应用Windows Theme问题。
-* `win`包添加Windows API: `EnumWindows`、`EnumChildWindows`、`SetBkMode`以及一些Windows下ListView常量。。 
-* 添加一个simplelibvlc测试例程（已在Windows、MacOS、Linux Mint下测试通过，linux表现不佳）（主要测试可行性）。 
-* 由于sourceforge.net已经可以访问，liblcl macOS下的二进制已经由2.0.2编译。
-* 添加一个新包`floatpatch`：用于解决syscall不能返回浮点结果的问题（不支持arm）。 
-* Windows下的libvcl和liblcl移除`TMiniWebView`的边框和鼠标右键支持。
-* 添加`GetGDKWindowXID`解决linux下获取控件的X11 ID。
-* 添加一个新例子：listviewadvcustomdraw。
-* 添加TForm的ShowInTaskBar属性(用来兼容Lazarus)。  
-* Windows下的TMiniWebView添加ExecuteScript、ExecuteJS、LoadHTML方法及OnJSExternal事件，用法参考samples\miniwebview例子。 
-* 添加一个新的组件：TTaskDialog以及TTaskDialog对应例子samples\taskdialog。
-* 进一步完善macOS下TMiniWebview组件并移除carbon支持。
+* 新增：`win`包添加Windows API: `EnumWindows`、`EnumChildWindows`、`SetBkMode`以及一些Windows下ListView常量。。 
+* 新增：添加一个simplelibvlc测试例程（已在Windows、MacOS、Linux Mint下测试通过，linux表现不佳）（主要测试可行性）。 
+* 调整：由于sourceforge.net已经可以访问，liblcl macOS下的二进制已经由2.0.2编译。
+* 新增：添加一个新包`floatpatch`：用于解决syscall不能返回浮点结果的问题（不支持arm）。 
+* 修改：Windows下的libvcl和liblcl移除`TMiniWebView`的边框和鼠标右键支持。
+* 新增：添加`GetGDKWindowXID`解决linux下获取控件的X11 ID。
+* 新增：添加一个新例子：listviewadvcustomdraw。
+* 新增：添加TForm的ShowInTaskBar属性(用来兼容Lazarus)。  
+* 新增：Windows下的TMiniWebView添加ExecuteScript、ExecuteJS、LoadHTML方法及OnJSExternal事件，用法参考samples\miniwebview例子。 
+* 新增：添加一个新的组件：TTaskDialog以及TTaskDialog对应例子samples\taskdialog。
+* 修改：进一步完善macOS下TMiniWebview组件并移除carbon支持。
 
 
  -- res2go --
