@@ -4,6 +4,7 @@
 * [已知的Bug(Known bugs)](../wiki/%E5%B7%B2%E7%9F%A5%E7%9A%84Bug(Known-bugs))  
 * [中文WIKI(Chinese WIKI)](https://gitee.com/ying32/govcl/wikis/pages)  
 * [赞助名单(Donation list)](../wiki/%E8%B5%9E%E5%8A%A9%E5%90%8D%E5%8D%95(Donation-list))   
+* 视频教程(Video tutorial)：请加入QQ群获取   
 
 #### 重要说明( important note) 
 
