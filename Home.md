@@ -3,7 +3,7 @@
 * [为什么限制最低Go1.9(Why limit the minimum Go1.9)](../wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E9%99%90%E5%88%B6%E6%9C%80%E4%BD%8EGo1.9(Why-limit-the-minimum-Go1.9)) 
 * [已知的Bug(Known bugs)](../wiki/%E5%B7%B2%E7%9F%A5%E7%9A%84Bug(Known-bugs))  
 * [中文WIKI(Chinese WIKI)](https://gitee.com/ying32/govcl/wikis/pages)  
-* [赞助名单(Donation list)](https://gitee.com/ying32/govcl/wikis/pages)  
+* [赞助名单(Donation list)](../wiki/%E8%B5%9E%E5%8A%A9%E5%90%8D%E5%8D%95(Donation-list))   
 
 #### 重要说明( important note) 
 
