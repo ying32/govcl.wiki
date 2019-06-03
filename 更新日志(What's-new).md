@@ -1,5 +1,11 @@
 ## 下个版本，dev分支(Next version, dev branch)
 
+ -- govcl --  
+
+ -- res2go --  
+
+## v1.2.4 
+
  -- govcl --
 
 * 修复： Windows下liblcl某些控件不能正确应用Windows Theme问题。
@@ -15,7 +21,6 @@
 * 新增：添加一个新的组件：TTaskDialog以及TTaskDialog对应例子samples\taskdialog。
 * 修改：进一步完善macOS下TMiniWebview组件并移除carbon支持。
 * 重要：不再提供macOS 32位的预编译二进制liblcl.dylib了，如有需要可自行编译。
-
 
  -- res2go --
 
