@@ -2,6 +2,8 @@
 
  -- govcl --  
 
+* 新增：增加一个listviewadv1例子。
+
  -- res2go --  
 
 ## v1.2.4 
