@@ -3,7 +3,7 @@
  -- govcl --  
 
 * 新增：增加一个listviewadv1例子。  
-* 新增：添加部分控件的“AddItem”方法。  
+* 新增：liblcl：添加部分控件的“AddItem”方法。  
 
  -- res2go --  
 
