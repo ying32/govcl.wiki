@@ -4,8 +4,10 @@
 
 * 新增：增加一个listviewadv1例子。  
 * 新增：liblcl：添加部分控件的“AddItem”方法。  
+* 修复：liblcl“TDateTime”时区问题。
 
  -- res2go --  
+* 修复：遇到字符串的“+”符号时异常问题。
 
 ## v1.2.4 
 
