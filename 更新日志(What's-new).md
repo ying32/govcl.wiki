@@ -6,6 +6,7 @@
 * 新增：liblcl：添加部分控件的“AddItem”方法。  
 * 修复：liblcl“TDateTime”时区问题。
 * 增加：支持liblcl“TCalendar”构建（实际为“TMonthCalendar”）。  
+* 添加：Delphi兼容Lazarus设计器的TCalendar类。
 
  -- res2go --  
 
