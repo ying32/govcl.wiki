@@ -5,9 +5,12 @@
 * 新增：增加一个listviewadv1例子。  
 * 新增：liblcl：添加部分控件的“AddItem”方法。  
 * 修复：liblcl“TDateTime”时区问题。
+* 增加：支持liblcl“TCalendar”构建（实际为“TMonthCalendar”）。  
 
  -- res2go --  
+
 * 修复：遇到字符串的“+”符号时异常问题。
+* 增加：支持liblcl“TCalendar”组件导出。
 
 ## v1.2.4 
 
