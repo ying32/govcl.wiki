@@ -1,6 +1,11 @@
 
 * [更新日志(What's new)](../wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97(What's-new))  
-* [为什么限制最低Go1.9(Why limit the minimum Go1.9)](../wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E9%99%90%E5%88%B6%E6%9C%80%E4%BD%8EGo1.9(Why-limit-the-minimum-Go1.9)) 
+
+* 为什么限制最低Go1.9(Why limit the minimum Go1.9)
+
+  * 1、因为Go1.9开始引入了`类型别名`的语法，使用别名可以减少很多类型的强转问题。（Because Go1.9 began to introduce the syntax of `type aliases`, using aliases can reduce many types of strong rotation problems.）  
+  * 2、又间接使用了Go1.8开始支持的`sync.Map`简化代码。（Indirectly, the `sync.Map` simplified code that Go1.8 started to support was used.）  
+
 * [已知的Bug(Known bugs)](../wiki/%E5%B7%B2%E7%9F%A5%E7%9A%84Bug(Known-bugs))  
 * [中文WIKI(Chinese WIKI)](https://gitee.com/ying32/govcl/wikis/pages)  
 * [赞助名单(Donation list)](../wiki/%E8%B5%9E%E5%8A%A9%E5%90%8D%E5%8D%95(Donation-list))   
