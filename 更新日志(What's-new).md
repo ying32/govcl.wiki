@@ -4,11 +4,11 @@
 
 * 新增：增加一个listviewadv1例子。  
 * 新增：liblcl：添加部分控件的“AddItem”方法。  
-* 修复：liblcl“TDateTime”时区问题。
-* 增加：支持liblcl“TCalendar”构建（实际为“TMonthCalendar”）。  
-* 添加：Delphi兼容Lazarus设计器的TCalendar类。
-* 新增：为所有继承自TControl的组件添加“Margins”方法。
-* 新增：添加兼容Delphi的“TMargins”类。
+* 修复：liblcl：“TDateTime”时区问题。
+* 新增：liblcl：支持“TCalendar”构建（实际为“TMonthCalendar”）。  
+* 新增：libvcl：添加兼容Lazarus设计器的TCalendar类。
+* 新增：liblcl：为所有继承自TControl的组件添加“Margins”方法。
+* 新增：liblcl：添加兼容Delphi的“TMargins”类。
 
  -- res2go --  
 
