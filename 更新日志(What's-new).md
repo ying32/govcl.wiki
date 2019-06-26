@@ -7,6 +7,8 @@
 * 修复：liblcl“TDateTime”时区问题。
 * 增加：支持liblcl“TCalendar”构建（实际为“TMonthCalendar”）。  
 * 添加：Delphi兼容Lazarus设计器的TCalendar类。
+* 为所有继承自TControl的组件添加“Margins”方法。
+* 添加兼容Delphi的“TMargins”类。
 
  -- res2go --  
 
