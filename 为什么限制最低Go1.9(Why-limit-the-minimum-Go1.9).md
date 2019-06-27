@@ -1,2 +1,0 @@
-* 1、因为Go1.9开始引入了`类型别名`的语法，使用别名可以减少很多类型的强转问题。（Because Go1.9 began to introduce the syntax of `type aliases`, using aliases can reduce many types of strong rotation problems.）  
-* 2、又间接使用了Go1.8开始支持的`sync.Map`简化代码。（Indirectly, the `sync.Map` simplified code that Go1.8 started to support was used.）  
