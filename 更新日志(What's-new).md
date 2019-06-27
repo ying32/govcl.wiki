@@ -9,6 +9,7 @@
 * 新增：libvcl：添加兼容Lazarus设计器的TCalendar类。
 * 新增：liblcl：为所有继承自TControl的组件添加“Margins”方法。
 * 新增：liblcl：添加兼容Delphi的“TMargins”类。
+* 修改：独立vcl.ThreadSync的回调。 
 
  -- res2go --  
 
