@@ -10,7 +10,8 @@
 * 新增：liblcl：为所有继承自TControl的组件添加“Margins”方法。
 * 新增：liblcl：添加兼容Delphi的“TMargins”类。
 * 修改：独立vcl.ThreadSync的回调。 
-* 修改：libvcl：使用SendMessage替代TThread.Synchronize，用来解决某些情况下异常问题，并保留原有方法并命名为vcl.ThreadSyncVcl。
+* 修改：libvcl：使用SendMessage替代TThread.Synchronize，用来解决某些情况下异常问题，并保留原有方法并命名为vcl.ThreadSyncVcl。 
+* 增加：新增一个扩展组件机制，在不修改原govcl代码的情况下扩展组件，演示例程为myext。
 
  -- res2go --  
 
