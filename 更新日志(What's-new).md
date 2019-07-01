@@ -2,6 +2,12 @@
 
  -- govcl --  
 
+ -- res2go --  
+
+## v1.2.5 
+
+ -- govcl --  
+
 * 新增：增加一个listviewadv1例子。  
 * 新增：liblcl：添加部分控件的“AddItem”方法。  
 * 修复：liblcl：“TDateTime”时区问题。
