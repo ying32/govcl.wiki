@@ -3,6 +3,10 @@
 
  -- govcl --  
 
+* libvcl/liblcl：不再导出"DGetParam"函数，使用go原生获取。
+* libvcl/liblcl："SendEventSrc"函数调整为最大支持2个参数，与导出的”MySyscall“函数支持参数个数保持一致。
+* govcl最低要求liblcl或者libvcl二进制版本为1.2.6。
+
  -- res2go --  
 
 ## v1.2.5 
