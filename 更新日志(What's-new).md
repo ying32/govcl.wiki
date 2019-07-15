@@ -6,7 +6,7 @@
 * 删除：libvcl/liblcl：不再导出"DGetParam"函数，使用go原生获取。  
 * 修改：libvcl/liblcl："SendEventSrc"函数调整为最大支持12个参数，与导出的”MySyscall“函数支持参数个数保持一致。  
 * 调整：govcl最低要求liblcl或者libvcl二进制版本为1.2.6。  
-* 增加：添加支持Window 32位libvcl/liblcl内存加载方式。需要在编译命令中加入`-tags memorydll`标识。  
+* 增加：添加支持Window 32位libvcl/liblcl内存加载方式。需要在编译命令中加入`-tags memorydll`标识，具体请参见gitee上的WIKI和例子。  
 * 增加：添加一个Windows 32位下内存加载libvcl/liblcl示例。  
 
 
