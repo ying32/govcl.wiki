@@ -10,6 +10,10 @@ v1.2.6-beta.2
 * 调整：govcl最低要求liblcl或者libvcl二进制版本为1.2.6。  
 * 增加：添加支持Window 32位libvcl/liblcl内存加载方式。需要在编译命令中加入`-tags memorydll`标识，具体请参见gitee上的WIKI和例子。  
 * 增加：添加一个Windows 32位下内存加载libvcl/liblcl示例：memloaddll。  
+* 增加：添加一个TValueListEditor示例valuelisteditor。
+* 增加：添加一个Windows下注册全局热键示例：registerHotKey。
+* 增加：win包添加一些注册热键相关的常量与API。
+* 增加：rtl包添加一个ShiftStateToWord函数。
 
 
  -- res2go --  
