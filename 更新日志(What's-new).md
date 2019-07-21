@@ -14,9 +14,13 @@ v1.2.6-beta.2
 * 增加：添加一个Windows下注册全局热键示例：registerHotKey。
 * 增加：win包添加一些注册热键相关的常量与API。
 * 增加：rtl包添加一个ShiftStateToWord函数。
-
+* 增加：添加一个自绘时钟示例。
+* 增加：新增TComboBoxEx TFrame及相关类、属性、方法、事件。
+* 调整：可从资源中加载TFrame。
 
  -- res2go --  
+
+* 增加：支持TComboBoxEx导出，添加默认构造方法。
 
 ## v1.2.5 
 
