@@ -17,7 +17,7 @@ v1.2.6-beta.2
 * 增加：添加一个自绘时钟示例（见samples/clock示例）。
 * 增加：新增TComboBoxEx TFrame及相关类、属性、方法、事件。
 * 调整：可从资源中加载TFrame（见samples/res2goTest/Test示例）。
-* 半圆：添加一个TComboBoxEx组件示例。
+* 增加：添加一个TComboBoxEx组件示例。
 
  -- res2go --  
 
