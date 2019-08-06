@@ -1,5 +1,6 @@
 ### VCL的Bugs(Bugs from VCL)
 
+* 超大字符串（大约超过13万左右的字符串）出现内存访问错误，暂未知原因，也未有解决方法。
 
 ### LCL的Bugs(Bugs from LCL)
 
