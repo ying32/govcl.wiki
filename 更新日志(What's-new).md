@@ -1,7 +1,11 @@
 ## 下个版本，dev分支(Next version, dev branch)
 **Please use Google Translate if your native language is not Chinese.**   
 
-v1.2.6-beta.3
+ -- govcl --  
+
+ -- res2go --  
+
+## v1.2.6.4
 
  -- govcl --  
 
