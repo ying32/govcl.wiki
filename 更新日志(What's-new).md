@@ -14,6 +14,7 @@
 * 修改：自动绑定事件中， TFrame的初始事件名称为OnFrameCreate。    
 * 修复：liblcl：尝试修复MacOS下文本控件Text属性中文错误问题。   
 * 修改：liblcl：切换至Lazarus 2.0.6版本编译，[Fixes for 2.0.6](https://wiki.freepascal.org/Lazarus_2.0_fixes_branch#Fixes_for_2.0.6_.28merged.29)。   
+* 调整：文本控件超大字符串获取问题。  
 
  -- res2go --   
 
