@@ -12,7 +12,7 @@
 * 修复：修复go版本>=1.13时，liblcl中字符串被GC回收问题。
 * 修改：更新miniblink扩展包，测试x64基本没问题，但x86仍有会有错误框弹出。
 * 修改：自动绑定事件中， TFrame的初始事件名称为OnFrameCreate。    
-* 修复：尝试修复MacOS下文本控件Text属性中文错误问题。   
+* 修复：liblcl：尝试修复MacOS下文本控件Text属性中文错误问题。   
 * 修改：liblcl切换至Lazarus 2.0.6版本编译，[Fixes for 2.0.6](https://wiki.freepascal.org/Lazarus_2.0_fixes_branch#Fixes_for_2.0.6_.28merged.29)。   
 
  -- res2go --   
