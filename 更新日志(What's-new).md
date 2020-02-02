@@ -3,6 +3,11 @@
 
 
  -- govcl --    
+
+* 增加：liblcl：部分控件增加ParentBackground属性  
+* 修改：调整资源窗口构建部分   
+* 移除：移除掉原来自己处理缩放相关（vcl.Application.SetFormScaled无效了，待我有2k显示器后再测试这个问题）    
+
  -- res2go --   
 
 ## v1.2.7  
