@@ -9,6 +9,7 @@
 * 移除：移除掉原来自己处理缩放相关（vcl.Application.SetFormScaled无效了，待我有2k显示器后再测试这个问题）   
 * 增加：liblcl添加支持Linux下Webbrowser组件（原TMiniWebview）。  
 * 增加：添加一个listviewitemedit例子，用于双击项目直接编辑数据。  
+* 增加：win包：添加一些windows下TListView API。
 
  -- res2go --   
 
