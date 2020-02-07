@@ -1,5 +1,7 @@
 ### VCL的Bugs(Bugs from VCL)
 
+* TJumpList组件的CustomCategories在windows10的某些版本出现了异常。  
+
 ### LCL的Bugs(Bugs from LCL)
 
 * Linux Mint 17下最小化托盘后(隐藏了主窗口)，主窗口不能显示出来
