@@ -1,6 +1,7 @@
 ### VCL的Bugs(Bugs from VCL)
 
 * TJumpList组件的CustomCategories在windows10的某些版本出现了异常。  
+* TTaskbar组件DoThumbPreviewRequest，当启用了TabProperties的CustomizedPreview值时会错误，不能设置成功。
 
 ### LCL的Bugs(Bugs from LCL)
 
