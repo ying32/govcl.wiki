@@ -12,6 +12,9 @@
 * 增加：win包：添加一些windows下TListView API。  
 * 增加：对types包中的一些类型定义增加了一些对应的方法函数。  
 * 修改：调整go字符串与libvcl/liblcl交互的方式。  
+* 增加：TMiniWebview增加一个SetIEVersion方法，限Windows。
+* 增加：rtl包中增加了一些文件名相关的函数。  
+
 
  -- res2go --   
 
