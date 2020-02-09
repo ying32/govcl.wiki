@@ -14,6 +14,7 @@
 * 修改：调整go字符串与libvcl/liblcl交互的方式。  
 * 增加：TMiniWebview增加一个SetIEVersion方法，限Windows。
 * 增加：rtl包中增加了一些文件名相关的函数。  
+* 修改：dylib改变为子模块，并移动到github.com/ying32/dylib
 
 
  -- res2go --   
