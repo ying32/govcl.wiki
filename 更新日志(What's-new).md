@@ -18,6 +18,7 @@
 * 尝试支持windows 64位的内存dll加载模式。 
 * TAction和TMenuItem组件添加AutoCheck属性。 
 * TCanvas增加Polygon、Polyline、PolyBezier、PolyBezierTo(仅限libvcl)方法。  
+* dylib包移动到github/ying32/dylib。   
 
  -- res2go --   
 
