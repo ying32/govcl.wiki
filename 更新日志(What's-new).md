@@ -12,7 +12,7 @@
 * 增加：win包：添加一些windows下TListView API。  
 * 增加：对types包中的一些类型定义增加了一些对应的方法函数。  
 * 修改：调整go字符串与libvcl/liblcl交互的方式。  
-* 增加：TMiniWebview增加一个SetIEVersion方法，限Windows。
+* 增加：TMiniWebview增加一个SetIEVersion、GetIEVersion方法，并更新MiniWebview例子，限Windows。
 * 增加：rtl包中增加了一些文件名相关的函数。  
 * 增加：尝试支持windows 64位的内存dll加载模式。 
 * 增加：TAction和TMenuItem组件添加AutoCheck属性。 
