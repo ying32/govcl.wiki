@@ -14,11 +14,10 @@
 * 修改：调整go字符串与libvcl/liblcl交互的方式。  
 * 增加：TMiniWebview增加一个SetIEVersion方法，限Windows。
 * 增加：rtl包中增加了一些文件名相关的函数。  
-* 修改：dylib改变为子模块，并移动到github.com/ying32/dylib
-* 尝试支持windows 64位的内存dll加载模式。 
-* TAction和TMenuItem组件添加AutoCheck属性。 
-* TCanvas增加Polygon、Polyline、PolyBezier、PolyBezierTo(仅限libvcl)方法。  
-* dylib包移动到github/ying32/dylib。   
+* 增加：尝试支持windows 64位的内存dll加载模式。 
+* 增加：TAction和TMenuItem组件添加AutoCheck属性。 
+* 增加：TCanvas增加Polygon、Polyline、PolyBezier、PolyBezierTo(仅限libvcl)方法。  
+* 修改：dylib包移动到github/ying32/dylib。   
 
  -- res2go --   
 
