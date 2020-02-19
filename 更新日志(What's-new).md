@@ -18,6 +18,7 @@
 * 增加：TAction和TMenuItem组件添加AutoCheck属性。 
 * 增加：TCanvas增加Polygon、Polyline、PolyBezier、PolyBezierTo(仅限libvcl)方法。  
 * 修改：dylib包移动到github/ying32/dylib。   
+* 修复: 修复libvcl的TMiniWebview不响应按键事件。
 
  -- res2go --   
 
