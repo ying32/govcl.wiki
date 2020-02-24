@@ -19,7 +19,8 @@
 * 增加：TCanvas增加Polygon、Polyline、PolyBezier、PolyBezierTo(仅限libvcl)方法。  
 * 修改：dylib包移动到github/ying32/dylib。   
 * 修复: 修复libvcl的TMiniWebview不响应按键事件。 
-* 尝试：尝试解决windows下liblcl TMiniWebview不响应按键问题。
+* 尝试：尝试解决windows下liblcl TMiniWebview不响应按键问题。 
+* 增加：添加一个Lazarus源代码修补工具。
 
  -- res2go --   
 
