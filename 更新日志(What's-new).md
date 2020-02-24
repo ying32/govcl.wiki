@@ -4,8 +4,8 @@
 
  -- govcl --    
 
-* 增加：liblcl：部分控件增加ParentBackground属性  
-* 修改：调整资源窗口构建部分   
+* 增加：liblcl：部分控件增加ParentBackground属性。  
+* 修改：调整liblvcl、liblcl资源窗口构建部分。   
 * 移除：移除掉原来自己处理缩放相关（vcl.Application.SetFormScaled无效了，待我有2k显示器后再测试这个问题）   
 * 增加：liblcl添加支持Linux下Webbrowser组件（原TMiniWebview）。  
 * 增加：添加一个listviewitemedit例子，用于双击项目直接编辑数据。  
@@ -20,7 +20,8 @@
 * 修改：dylib包移动到github/ying32/dylib。   
 * 修复: 修复libvcl的TMiniWebview不响应按键事件。 
 * 尝试：尝试解决windows下liblcl TMiniWebview不响应按键问题。 
-* 增加：添加一个Lazarus源代码修补工具。
+* 增加：添加一个Lazarus源代码修补工具。  
+* 修改：liblcl：Windows下的TTrayIcon创建时，默认加载Application的Icon。  
 
  -- res2go --   
 
