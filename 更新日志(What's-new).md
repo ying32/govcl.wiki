@@ -23,6 +23,7 @@
 * 增加：添加一个Lazarus源代码修补工具。  
 * 修改：liblcl：Windows下的TTrayIcon创建时，默认加载Application的Icon。  
 * 增加：添加一个vcl.RegisterFormResource，用于CreateForm时自动查找对应资源。
+* 增加：添加一个简易的markdown编辑器，用于演示。
 
  -- res2go --   
 
