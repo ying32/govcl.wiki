@@ -22,8 +22,12 @@
 * 尝试：尝试解决windows下liblcl TMiniWebview不响应按键问题。 
 * 增加：添加一个Lazarus源代码修补工具。  
 * 修改：liblcl：Windows下的TTrayIcon创建时，默认加载Application的Icon。  
+* 增加：添加一个vcl.RegisterFormResource，用于CreateForm时自动查找对应资源。
 
  -- res2go --   
+
+* 删除：移除-outbytes选项，总是为True。
+* 增加：增加注册当前Form资源，用于自动加载。
 
 ## v1.2.7  
 
