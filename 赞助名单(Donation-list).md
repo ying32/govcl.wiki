@@ -18,4 +18,4 @@
 
 **感谢以上小伙伴的支持。** 
 
-**移动到 https://ying32.github.io/sponsor.html*
+**移动到 https://z-kit.cc/sponsor.html**
