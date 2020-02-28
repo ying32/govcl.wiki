@@ -8,7 +8,7 @@
 
 * [已知的Bug(Known bugs)](../wiki/%E5%B7%B2%E7%9F%A5%E7%9A%84Bug(Known-bugs))  
 * [中文WIKI(Chinese WIKI)](https://gitee.com/ying32/govcl/wikis/pages)  
-* [赞助名单(Donation list)](../wiki/%E8%B5%9E%E5%8A%A9%E5%90%8D%E5%8D%95(Donation-list))   
+* [赞助名单(Sponsored list)](https://z-kit.cc/sponsor.html)   
 * 视频教程(Video tutorial)：[请加入QQ群获取](https://jq.qq.com/?_wv=1027&k=5Sv7Qiq)   
 * [govcl视频教程(第三方)(govcl video tutorial (third party))](https://video.0-w.cc/videos/1)  
 
