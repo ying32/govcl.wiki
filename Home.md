@@ -1,6 +1,3 @@
-
-* [更新日志(What's new)](../wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97(What's-new))  
-
 * 为什么限制最低Go1.9(Why limit the minimum Go1.9)
 
   * 1、因为Go1.9开始引入了`类型别名`的语法，使用别名可以减少很多类型的强转问题。（Because Go1.9 began to introduce the syntax of `type aliases`, using aliases can reduce many types of strong rotation problems.）  
