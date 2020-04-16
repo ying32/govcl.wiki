@@ -35,3 +35,4 @@
 * liblcl下的`TCustomGrid`控件`SetRowCount`初始时要不就不调用，要不就设置为1行，这个问题是从2.0版本开始的，看了源代码里面将0改为1了，不然就会报"FixedRows can't be > RowCount"。 
 * MacOS下cocoa组件库`TForm.WindowState`获取无效，`IsZoomed`无效。
 * MacOS下cocoa组件库`TListItem.MakeVisible`不生效。
+* MacOS下cocoa组件库`TProgressBar`不能竖方向。
