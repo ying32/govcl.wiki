@@ -16,10 +16,8 @@
 
 #### 重要说明( important note) 
 
-* 1、目前govcl不会考虑加入第三组件（Currently govcl will not consider joining the third component）
-* 2、除特定Windows平台组件外，另新加入的必须要求Lazarus和Delphi有相同组件（In addition to specific Windows platform components, new additions must require Lazarus and Delphi to have the same components.）  
-
 #### 已知的Bug(Known bugs)  
+
 ##### VCL的Bugs(Bugs from VCL)
 
 * TJumpList组件的CustomCategories在windows10的某些版本出现了异常。  
