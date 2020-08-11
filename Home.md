@@ -16,11 +16,6 @@
 
 #### 已知的Bug(Known bugs)  
 
-##### VCL的Bugs(Bugs from VCL)
-
-* TJumpList组件的CustomCategories在windows10的某些版本出现了异常。  
-* TTaskbar组件DoThumbPreviewRequest，当启用了TabProperties的CustomizedPreview值时会错误，不能设置成功。
-
 ##### LCL的Bugs(Bugs from LCL)
 
 * Linux Mint 17下最小化托盘后(隐藏了主窗口)，主窗口不能显示出来
@@ -32,3 +27,8 @@
 * MacOS下cocoa组件库`TForm.WindowState`获取无效，`IsZoomed`无效。
 * MacOS下cocoa组件库`TListItem.MakeVisible`不生效。
 * MacOS下cocoa组件库`TProgressBar`不能竖方向。
+
+##### VCL的Bugs(Bugs from VCL)
+
+* TJumpList组件的CustomCategories在windows10的某些版本出现了异常。  
+* TTaskbar组件DoThumbPreviewRequest，当启用了TabProperties的CustomizedPreview值时会错误，不能设置成功。
