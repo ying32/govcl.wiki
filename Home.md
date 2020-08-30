@@ -1,10 +1,10 @@
 [中文文档](https://gitee.com/ying32/govcl/wikis/pages) | 
 [赞助名单](https://z-kit.cc/sponsor.html) | 
-[视频教程(cyanBone)](https://video.0-w.cc/videos/1)  
+[视频教程(非官方)](https://video.0-w.cc/videos/1)  
 
 [Chinese document](https://gitee.com/ying32/govcl/wikis/pages) | 
 [Sponsored list](https://z-kit.cc/sponsor.html) | 
-[Video tutorial(cyanBone)](https://video.0-w.cc/videos/1)  
+[Video tutorial(Unofficial)](https://video.0-w.cc/videos/1)  
 
 
 #### GoVCL说明(GoVCL instructions)
